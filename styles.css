@@ -1,0 +1,18 @@
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 200px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+img {
+    border: 1px solid;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 350px;
+    margin: 40px;
+}
